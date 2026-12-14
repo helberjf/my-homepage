@@ -25,11 +25,11 @@ describe("portfolio content", () => {
 
   it("prioritizes interviewer-ready project evidence", () => {
     const names = projects.map((project) => project.name);
-    expect(names).toContain("E-commerce & Services Platform");
-    expect(names).toContain("Gym Management Platform");
-    expect(names).toContain("AI Tutor for Kids");
-    expect(names).toContain("AWS Serverless Orders");
-    expect(names).toContain("Agenda Productivity App");
-    expect(names).toContain("Logs Microservice");
+    expect(names).toEqual([
+      "E-commerce & Services Platform",
+      "AWS Warehouse Intake",
+      "Logs Microservices",
+      "Tutor and Professor"
+    ]);
   });
 });
