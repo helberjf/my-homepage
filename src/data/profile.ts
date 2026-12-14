@@ -85,11 +85,10 @@ const englishResumeSections: ResumeSection[] = [
   {
     title: "Selected Projects",
     items: [
-      "AWS Serverless Orders: event-driven TypeScript backend with Lambda, API Gateway, Cognito, DynamoDB Streams, SQS, EventBridge and SNS; transactional outbox, idempotent consumers, DLQs, AWS SAM and 137 automated tests.",
-      "AWS Warehouse Intake: multi-warehouse receiving on ECS/Fargate, DynamoDB and SQS without Lambda; durable outbox, idempotent stock updates, dead-letter queue, CloudFormation and load tests.",
       "E-commerce & Services Platform: Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, 40+ REST endpoints, MercadoPago/Pix, HMAC-verified webhooks, RBAC and a Gemini assistant.",
-      "Logs Microservice: Express 5, BullMQ/Redis worker, PostgreSQL, ingestion deduplication, dead-letter tracking, Prometheus metrics, OpenAPI and Docker.",
-      "AI Tutor: Next.js + FastAPI study platform with AI-generated lessons, spaced repetition, authentication and Playwright end-to-end tests."
+      "AWS Warehouse Intake: multi-warehouse receiving on ECS/Fargate, DynamoDB and SQS without Lambda; durable outbox, idempotent stock updates, dead-letter queue, CloudFormation and load tests.",
+      "Logs Microservices: Express 5, BullMQ/Redis worker, PostgreSQL, ingestion deduplication, dead-letter tracking, Prometheus metrics, OpenAPI and Docker.",
+      "Tutor and Professor: Next.js + FastAPI study platform with AI-generated lessons, spaced repetition, authentication and Playwright end-to-end tests."
     ]
   },
   {
@@ -149,11 +148,10 @@ const portugueseResumeSections: ResumeSection[] = [
   {
     title: "Projetos Selecionados",
     items: [
-      "AWS Serverless Orders: backend TypeScript orientado a eventos com Lambda, API Gateway, Cognito, DynamoDB Streams, SQS, EventBridge e SNS; transactional outbox, consumidores idempotentes, DLQs, AWS SAM e 137 testes automatizados.",
-      "AWS Warehouse Intake: recebimento em vários armazéns com ECS/Fargate, DynamoDB e SQS, sem Lambda; outbox durável, atualização idempotente de estoque, dead-letter queue, CloudFormation e testes de carga.",
       "E-commerce & Services Platform: Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, 40+ endpoints REST, MercadoPago/Pix, webhooks verificados com HMAC, RBAC e assistente Gemini.",
-      "Logs Microservice: Express 5, worker BullMQ/Redis, PostgreSQL, deduplicação na ingestão, registro de dead letters, métricas Prometheus, OpenAPI e Docker.",
-      "AI Tutor: plataforma de estudos Next.js + FastAPI com aulas geradas por IA, repetição espaçada, autenticação e testes end-to-end com Playwright."
+      "AWS Warehouse Intake: recebimento em vários armazéns com ECS/Fargate, DynamoDB e SQS, sem Lambda; outbox durável, atualização idempotente de estoque, dead-letter queue, CloudFormation e testes de carga.",
+      "Logs Microservices: Express 5, worker BullMQ/Redis, PostgreSQL, deduplicação na ingestão, registro de dead letters, métricas Prometheus, OpenAPI e Docker.",
+      "Tutor and Professor: plataforma de estudos Next.js + FastAPI com aulas geradas por IA, repetição espaçada, autenticação e testes end-to-end com Playwright."
     ]
   },
   {
@@ -205,14 +203,12 @@ export const profile: Profile = {
     en: [
       "Postgraduate specialization in Artificial Intelligence at FGV",
       "Brazilian Navy officer with leadership experience under pressure",
-      "Management platform built for Máquina Team, a fight club",
       "Event-driven AWS backends with transactional outbox and idempotent consumers",
       "Preparing for AWS Certified Developer – Associate (DVA-C02)"
     ],
     pt: [
       "Pós-graduação em Inteligência Artificial pela FGV",
       "Oficial da Marinha do Brasil, com experiência de liderança sob pressão",
-      "Plataforma de gestão feita para a Máquina Team, academia de luta",
       "Backends orientados a eventos na AWS com transactional outbox e consumidores idempotentes",
       "Em preparação para a AWS Certified Developer – Associate (DVA-C02)"
     ]
@@ -220,12 +216,12 @@ export const profile: Profile = {
   recruiterSummary: {
     en: [
       "I build more than interfaces: I connect product requirements, backend rules, databases, integrations, deployment and user experience.",
-      "My strongest work includes Mapa Hóspede, a platform for accommodation hosts where I am the lead developer; an event-driven orders backend and a multi-warehouse receiving system on AWS; a management platform built for Máquina Team; an e-commerce and services platform documented as a public case study; and an AI study platform.",
+      "My main projects are an e-commerce and services platform documented as a public case study, a multi-warehouse receiving system on AWS, an asynchronous log ingestion service and Tutor and Professor, a study platform with AI features.",
       "The pattern is consistent: TypeScript-first applications, typed data layers, authentication, payments, role-based dashboards, automated tests and documentation that explains the trade-offs."
     ],
     pt: [
       "Construo mais do que interfaces: conecto requisitos de produto, regras de backend, bancos de dados, integrações, deploy e experiência do usuário.",
-      "Meus trabalhos mais fortes incluem o Mapa Hóspede, plataforma para anfitriões em que sou o desenvolvedor principal; um backend de pedidos orientado a eventos e um sistema de recebimento em vários armazéns na AWS; uma plataforma de gestão feita para a Máquina Team; uma plataforma de e-commerce e serviços documentada em estudo de caso público; e uma plataforma de estudos com IA.",
+      "Meus principais projetos são uma plataforma de e-commerce e serviços documentada em estudo de caso público, um sistema de recebimento em vários armazéns na AWS, um serviço assíncrono de ingestão de logs e o Tutor and Professor, uma plataforma de estudos com recursos de IA.",
       "O padrão é consistente: aplicações TypeScript, camadas de dados tipadas, autenticação, pagamentos, painéis por perfil, testes automatizados e documentação que explica os trade-offs."
     ]
   },
@@ -233,13 +229,11 @@ export const profile: Profile = {
     en: [
       { value: "AWS", label: "Serverless and ECS/Fargate backends with DynamoDB, SQS and EventBridge" },
       { value: "40+", label: "REST endpoints in the e-commerce platform" },
-      { value: "Live demo", label: "Management platform built for Máquina Team" },
       { value: "300h+", label: "AI specialization through FGV and Brazilian Navy" }
     ],
     pt: [
       { value: "AWS", label: "Backends serverless e ECS/Fargate com DynamoDB, SQS e EventBridge" },
       { value: "40+", label: "endpoints REST na plataforma de e-commerce" },
-      { value: "Demo no ar", label: "plataforma de gestão feita para a Máquina Team" },
       { value: "300h+", label: "especialização em IA pela FGV e Marinha" }
     ]
   },
