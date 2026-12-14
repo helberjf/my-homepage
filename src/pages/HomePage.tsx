@@ -14,7 +14,11 @@ export function HomePage() {
     <>
       <section className="hero-section">
         <div className="hero-copy">
-          <p className="eyebrow">{profile.location}</p>
+          <div className="availability">
+            {profile.availability[language].map((item) => (
+              <p key={item}>{item}</p>
+            ))}
+          </div>
           <h1>Helber Soares</h1>
           <p className="hero-role">{hero.role}</p>
           <p className="hero-summary">{hero.summary}</p>

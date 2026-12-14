@@ -30,6 +30,7 @@ type Profile = {
   defaultLanguage: Language;
   name: string;
   location: string;
+  availability: Localized<string[]>;
   contact: {
     email: string;
     phone: string;
@@ -74,12 +75,11 @@ const englishResumeSections: ResumeSection[] = [
     title: "Experience",
     items: [
       "Full Stack Developer, Independent projects, October 2025 to present.",
-      "Máquina Team (fight club): website with Mercado Pago checkout, then a management platform with memberships, store, CRM, WhatsApp and Web Push messaging and role-based dashboards (Next.js, Prisma, PostgreSQL, Redis).",
+      "Norwell Brasil and DPI Planning Center (client work): multilingual and quote-request websites built with React and TypeScript, with SEO, accessibility checks and Playwright tests.",
       "Mapa Hóspede: lead developer of a platform where accommodation hosts publish digital guest guides (React, TypeScript, Express, PostgreSQL/Drizzle, Stripe).",
-      "Norwell Brasil and DPI Planning Center: multilingual and quote-request websites built with React and TypeScript, with SEO, accessibility checks and Playwright tests.",
-      "Brazilian Navy, Marine Corps Officer (First Lieutenant), February 2011 to present, Rio de Janeiro, Brazil. Includes officer training at the Brazilian Naval Academy (2014 to 2019).",
-      "Lead and coordinate teams in high-responsibility operations: planning, briefing and executing under time pressure.",
-      "Completed a 300+ hour specialization in Artificial Intelligence for Military Applications (Brazilian Navy / FGV): machine learning, data engineering, computer vision and Python."
+      "Máquina Team (personal project): website with Mercado Pago checkout and a management platform with memberships, store, CRM, messaging and role-based dashboards for a fight club (Next.js, Prisma, PostgreSQL, Redis). Built, but never fully rolled out.",
+      "Brazilian Navy, Marine Corps Officer (First Lieutenant), February 2011 to present, Rio de Janeiro, Brazil. Includes the Naval College (Colégio Naval, 2011 to 2013) and the Naval Academy (Escola Naval, 2014 to 2019).",
+      "Personnel management and mission planning for 400 service members."
     ]
   },
   {
@@ -94,8 +94,9 @@ const englishResumeSections: ResumeSection[] = [
   {
     title: "Education",
     items: [
-      "FGV, Postgraduate Specialization in Artificial Intelligence, January 2024 to April 2025. Final project: YOLOv10-based computer vision system for military vehicle detection and classification.",
-      "Brazilian Naval Academy (Escola Naval), Bachelor's degree in Naval Science (Mechanical Engineering track), January 2014 to December 2019."
+      "FGV, MBA in Artificial Intelligence Applied to Military Systems (lato sensu postgraduate specialization, 400 hours), January 2024 to March 2025. Final project: YOLOv10-based computer vision system for military vehicle detection and classification.",
+      "Brazilian Naval Academy (Escola Naval), Bachelor's degree in Naval Science (Mechanical Engineering track), 2014 to 2019.",
+      "Brazilian Naval College (Colégio Naval), 2011 to 2013."
     ]
   },
   {
@@ -109,7 +110,7 @@ const englishResumeSections: ResumeSection[] = [
   },
   {
     title: "Languages",
-    items: ["Portuguese: native.", "English: advanced.", "Spanish: intermediate.", "French: beginner."]
+    items: ["Portuguese: native.", "English: advanced.", "Spanish: advanced.", "French: beginner."]
   }
 ];
 
@@ -137,12 +138,11 @@ const portugueseResumeSections: ResumeSection[] = [
     title: "Experiência",
     items: [
       "Desenvolvedor Full Stack, Projetos independentes, outubro de 2025 até o momento.",
-      "Máquina Team (academia de luta): site com checkout Mercado Pago e, depois, plataforma de gestão com planos, loja, CRM, mensagens por WhatsApp e Web Push e painéis por perfil (Next.js, Prisma, PostgreSQL, Redis).",
+      "Norwell Brasil e DPI Planning Center (trabalho para clientes): sites multilíngues e de pedido de orçamento com React e TypeScript, SEO, verificações de acessibilidade e testes Playwright.",
       "Mapa Hóspede: desenvolvedor principal de uma plataforma em que anfitriões publicam guias digitais para hóspedes (React, TypeScript, Express, PostgreSQL/Drizzle, Stripe).",
-      "Norwell Brasil e DPI Planning Center: sites multilíngues e de pedido de orçamento com React e TypeScript, SEO, verificações de acessibilidade e testes Playwright.",
-      "Marinha do Brasil, Oficial Fuzileiro Naval (Primeiro-Tenente), fevereiro de 2011 até o momento, Rio de Janeiro, Brasil. Inclui a formação de oficial na Escola Naval (2014 a 2019).",
-      "Lidera e coordena equipes em operações de alta responsabilidade: planejamento, briefing e execução sob pressão de tempo.",
-      "Concluiu especialização de mais de 300 horas em Inteligência Artificial para Aplicações Militares (Marinha do Brasil / FGV): machine learning, engenharia de dados, visão computacional e Python."
+      "Máquina Team (projeto pessoal): site com checkout Mercado Pago e plataforma de gestão com planos, loja, CRM, mensagens e painéis por perfil para uma academia de luta (Next.js, Prisma, PostgreSQL, Redis). Construída, mas nunca implantada por completo.",
+      "Marinha do Brasil, Oficial Fuzileiro Naval (Primeiro-Tenente), fevereiro de 2011 até o momento, Rio de Janeiro, Brasil. Inclui o Colégio Naval (2011 a 2013) e a Escola Naval (2014 a 2019).",
+      "Gestão de pessoal e planejamento de missões de 400 militares."
     ]
   },
   {
@@ -157,8 +157,9 @@ const portugueseResumeSections: ResumeSection[] = [
   {
     title: "Formação",
     items: [
-      "FGV, Pós-graduação Lato Sensu em Inteligência Artificial, janeiro de 2024 a abril de 2025. Projeto final: sistema de visão computacional com YOLOv10 para detecção e classificação de veículos militares.",
-      "Escola Naval, Bacharelado em Ciências Navais (habilitação em Mecânica), janeiro de 2014 a dezembro de 2019."
+      "FGV, MBA em Inteligência Artificial Aplicada a Sistemas Militares (pós-graduação lato sensu, 400 horas), janeiro de 2024 a março de 2025. Projeto final: sistema de visão computacional com YOLOv10 para detecção e classificação de veículos militares.",
+      "Escola Naval, Bacharelado em Ciências Navais (habilitação em Mecânica), 2014 a 2019.",
+      "Colégio Naval, 2011 a 2013."
     ]
   },
   {
@@ -172,7 +173,7 @@ const portugueseResumeSections: ResumeSection[] = [
   },
   {
     title: "Idiomas",
-    items: ["Português: nativo.", "Inglês: avançado.", "Espanhol: intermediário.", "Francês: iniciante."]
+    items: ["Português: nativo.", "Inglês: avançado.", "Espanhol: avançado.", "Francês: iniciante."]
   }
 ];
 
@@ -180,6 +181,16 @@ export const profile: Profile = {
   defaultLanguage: "en",
   name: "Helber Soares",
   location: "Rio de Janeiro, Brazil",
+  availability: {
+    en: [
+      "Based in Rio de Janeiro, Brazil (UTC-3). Open to remote, relocation or visa sponsorship.",
+      "Available to start at any time. 8 hours a day dedicated to software development."
+    ],
+    pt: [
+      "Baseado no Rio de Janeiro, Brasil (UTC-3). Aberto a trabalho remoto, relocação ou patrocínio de visto.",
+      "Disponível para começar a qualquer momento. 8 horas por dia dedicadas ao desenvolvimento."
+    ]
+  },
   contact: {
     email: "helberjf@gmail.com",
     phone: "+55 32 99194-9689",
@@ -201,13 +212,13 @@ export const profile: Profile = {
   },
   credentials: {
     en: [
-      "Postgraduate specialization in Artificial Intelligence at FGV",
+      "MBA (postgraduate specialization) in AI Applied to Military Systems, FGV",
       "Brazilian Navy officer with leadership experience under pressure",
       "Event-driven AWS backends with transactional outbox and idempotent consumers",
       "Preparing for AWS Certified Developer – Associate (DVA-C02)"
     ],
     pt: [
-      "Pós-graduação em Inteligência Artificial pela FGV",
+      "MBA (pós-graduação) em IA Aplicada a Sistemas Militares pela FGV",
       "Oficial da Marinha do Brasil, com experiência de liderança sob pressão",
       "Backends orientados a eventos na AWS com transactional outbox e consumidores idempotentes",
       "Em preparação para a AWS Certified Developer – Associate (DVA-C02)"
@@ -229,12 +240,12 @@ export const profile: Profile = {
     en: [
       { value: "AWS", label: "Serverless and ECS/Fargate backends with DynamoDB, SQS and EventBridge" },
       { value: "40+", label: "REST endpoints in the e-commerce platform" },
-      { value: "300h+", label: "AI specialization through FGV and Brazilian Navy" }
+      { value: "400h", label: "AI postgraduate program at FGV" }
     ],
     pt: [
       { value: "AWS", label: "Backends serverless e ECS/Fargate com DynamoDB, SQS e EventBridge" },
       { value: "40+", label: "endpoints REST na plataforma de e-commerce" },
-      { value: "300h+", label: "especialização em IA pela FGV e Marinha" }
+      { value: "400h", label: "pós-graduação em IA pela FGV" }
     ]
   },
   stackGroups: {
@@ -267,14 +278,16 @@ export const profile: Profile = {
   },
   education: {
     en: [
-      "FGV, Postgraduate Specialization in Artificial Intelligence, January 2024 to April 2025.",
+      "FGV, MBA in Artificial Intelligence Applied to Military Systems (lato sensu postgraduate specialization, 400 hours), January 2024 to March 2025.",
       "Final project: YOLOv10-based computer vision system for military vehicle detection and classification.",
-      "Brazilian Naval Academy (Escola Naval), Bachelor's degree in Naval Science (Mechanical Engineering track), January 2014 to December 2019."
+      "Brazilian Naval Academy (Escola Naval), Bachelor's degree in Naval Science (Mechanical Engineering track), 2014 to 2019.",
+      "Brazilian Naval College (Colégio Naval), 2011 to 2013."
     ],
     pt: [
-      "FGV, Pós-graduação Lato Sensu em Inteligência Artificial, janeiro de 2024 a abril de 2025.",
+      "FGV, MBA em Inteligência Artificial Aplicada a Sistemas Militares (pós-graduação lato sensu, 400 horas), janeiro de 2024 a março de 2025.",
       "Projeto final: sistema de visão computacional com YOLOv10 para detecção e classificação de veículos militares.",
-      "Escola Naval, Bacharelado em Ciências Navais (habilitação em Mecânica), janeiro de 2014 a dezembro de 2019."
+      "Escola Naval, Bacharelado em Ciências Navais (habilitação em Mecânica), 2014 a 2019.",
+      "Colégio Naval, 2011 a 2013."
     ]
   },
   certifications: {
@@ -292,8 +305,8 @@ export const profile: Profile = {
     ]
   },
   languages: {
-    en: ["Portuguese: native", "English: advanced", "Spanish: intermediate", "French: beginner"],
-    pt: ["Português: nativo", "Inglês: avançado", "Espanhol: intermediário", "Francês: iniciante"]
+    en: ["Portuguese: native", "English: advanced", "Spanish: advanced", "French: beginner"],
+    pt: ["Português: nativo", "Inglês: avançado", "Espanhol: avançado", "Francês: iniciante"]
   },
   services: {
     en: ["Web development", "Application development", "AI automation", "Full-stack MVPs"],
