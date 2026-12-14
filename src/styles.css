@@ -503,3 +503,91 @@ main {
     box-shadow: none;
   }
 }
+
+.availability {
+  margin-bottom: 0.75rem;
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.availability p,
+.resume-availability p {
+  margin: 0;
+}
+
+.resume-availability {
+  padding: 0.75rem 0 0;
+  font-weight: 700;
+}
+
+.resume-download {
+  display: inline-flex;
+}
+
+.resume-project-link {
+  margin-left: 0.4rem;
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+/* One-page A4 résumé (used by scripts/generate-resume-pdf.mjs and browser printing). */
+@media print {
+  .resume-page {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 8.6pt;
+    line-height: 1.32;
+  }
+
+  .resume-header {
+    grid-template-columns: 1fr auto;
+    gap: 0.75rem;
+    padding-bottom: 0.3rem;
+  }
+
+  .resume-header h1,
+  .resume-download,
+  .resume-subtitle,
+  .resume-contact svg {
+    display: none;
+  }
+
+  .resume-header h2 {
+    margin: 0;
+    font-size: 17pt;
+  }
+
+  .resume-header p {
+    margin: 0;
+  }
+
+  .resume-contact {
+    gap: 0;
+    font-size: 8pt;
+    text-align: right;
+  }
+
+  .resume-contact a {
+    justify-content: flex-end;
+    text-decoration: none;
+  }
+
+  .resume-availability {
+    padding-top: 0.3rem;
+  }
+
+  .resume-section {
+    padding: 0.3rem 0;
+  }
+
+  .resume-section h3 {
+    margin: 0 0 0.1rem;
+    font-size: 9.6pt;
+    text-transform: uppercase;
+  }
+
+  .resume-section ul {
+    padding-left: 0.95rem;
+  }
+}

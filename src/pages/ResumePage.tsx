@@ -1,6 +1,19 @@
-import { Github, Linkedin, Mail, Phone } from "lucide-react";
+import { Download, Github, Linkedin, Mail, Phone } from "lucide-react";
 import { profile } from "../data/profile";
+import { projects } from "../data/projects";
 import { useLanguage } from "../i18n/language";
+
+const linkLabels = { demo: "demo", caseStudy: "case study", repo: "repo" } as const;
+
+// Résumé lines that start with a project name get that project's links.
+function projectLinks(item: string) {
+  const project = projects.find(({ name }) => item.startsWith(`${name}:`));
+  return project?.links.map((link) => (
+    <a className="resume-project-link" href={link.href} key={link.href} target="_blank" rel="noreferrer">
+      {linkLabels[link.type]}
+    </a>
+  ));
+}
 
 export function ResumePage() {
   const { language } = useLanguage();
@@ -13,7 +26,11 @@ export function ResumePage() {
           <h1>{resume.title}</h1>
           <h2>{profile.name}</h2>
           <p>{profile.hero[language].role}</p>
-          <p>{resume.subtitle}</p>
+          <p className="resume-subtitle">{resume.subtitle}</p>
+          <a className="button button-primary resume-download" href="/helber-soares-resume.pdf" download>
+            <Download aria-hidden="true" size={16} />
+            {language === "en" ? "Download PDF" : "Baixar PDF (inglês)"}
+          </a>
         </div>
         <address className="resume-contact">
           <a href={`mailto:${profile.contact.email}`}>
@@ -32,16 +49,24 @@ export function ResumePage() {
             <Linkedin aria-hidden="true" size={16} />
             {profile.contact.linkedin.label}
           </a>
-          <span>{profile.location}</span>
         </address>
       </header>
+
+      <div className="resume-availability">
+        {profile.availability[language].map((item) => (
+          <p key={item}>{item}</p>
+        ))}
+      </div>
 
       {resume.sections.map((section) => (
         <section className="resume-section" key={section.title}>
           <h3>{section.title}</h3>
           <ul>
             {section.items.map((item) => (
-              <li key={item}>{item}</li>
+              <li key={item}>
+                {item}
+                {projectLinks(item)}
+              </li>
             ))}
           </ul>
         </section>

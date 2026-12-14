@@ -33,6 +33,16 @@ pnpm run preview
 
 The build type-checks the project before producing `dist`. [Routing tests](src/__tests__/app-routing.test.tsx) cover page selection and language switching; [content tests](src/__tests__/content.test.ts) check the structured profile/project content. These checks do not validate external repository links or third-party résumé parsing.
 
+## Résumé PDF
+
+The Résumé page offers a one-page PDF, committed as `public/helber-soares-resume.pdf`. After changing résumé content, regenerate it and commit the result:
+
+```bash
+pnpm run resume:pdf
+```
+
+The script prints the `/resume` page with the installed Microsoft Edge (`RESUME_BROWSER_CHANNEL=chrome` for Chrome) and fails if it does not fit on one page.
+
 ## Update the content
 
 - [src/data/profile.ts](src/data/profile.ts): profile and résumé content.
