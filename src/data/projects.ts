@@ -14,7 +14,7 @@ export type Project = {
   problem: Localized<string>;
   architecture: Localized<string>;
   highlights: Localized<string[]>;
-  talkingPoints: Localized<string[]>;
+  askMeAbout: Localized<string[]>;
 };
 
 export const projects: Project[] = [
@@ -35,16 +35,16 @@ export const projects: Project[] = [
       pt: "Pequenos negócios precisam reunir produtos, serviços, gestão de clientes, pagamentos e análises em um só lugar, em vez de ferramentas desconectadas."
     },
     architecture: {
-      en: "Single Next.js App Router application with 40+ REST route handlers, PostgreSQL/Supabase through Prisma, NextAuth v5 RBAC, Cloudflare R2 media storage, MercadoPago/Pix webhooks and Google Gemini features wired into product and support workflows.",
-      pt: "Aplicação única em Next.js App Router com 40+ rotas REST, PostgreSQL/Supabase via Prisma, RBAC com NextAuth v5, Cloudflare R2 para mídia, webhooks MercadoPago/Pix e recursos Google Gemini nos fluxos de produto e suporte."
+      en: "Single Next.js App Router application with 118 REST route handlers, PostgreSQL/Supabase through Prisma, NextAuth v5 RBAC, Cloudflare R2 media storage, MercadoPago/Pix webhooks and Google Gemini features wired into product and support workflows.",
+      pt: "Aplicação única em Next.js App Router com 118 handlers REST, PostgreSQL/Supabase via Prisma, RBAC com NextAuth v5, Cloudflare R2 para mídia, webhooks MercadoPago/Pix e recursos Google Gemini nos fluxos de produto e suporte."
     },
     highlights: {
-      en: ["HMAC-verified payment webhooks before mutating orders.", "Role-based dashboards for customer, staff and admin users.", "SEO-aware SSG/SSR/ISR strategy across public routes.", "Rate limiting, Zod validation, bcrypt/JWT flows and RBAC."],
-      pt: ["Webhooks de pagamento verificados com HMAC antes de alterar pedidos.", "Dashboards por perfil para cliente, equipe e administrador.", "Estratégia de SEO com SSG/SSR/ISR nas rotas públicas.", "Rate limiting, validação com Zod, fluxos bcrypt/JWT e RBAC."]
+      en: ["HMAC-verified payment webhooks before mutating orders.", "Role-based dashboards for customer, staff and admin users.", "Server-rendered storefront in Portuguese and English, with metadata and JSON-LD.", "Rate limiting, Zod validation, bcrypt/JWT flows and RBAC."],
+      pt: ["Webhooks de pagamento verificados com HMAC antes de alterar pedidos.", "Dashboards por perfil para cliente, equipe e administrador.", "Loja renderizada no servidor em português e inglês, com metadados e JSON-LD.", "Rate limiting, validação com Zod, fluxos bcrypt/JWT e RBAC."]
     },
-    talkingPoints: {
-      en: ["Explain how payments, order state and webhook verification were modeled.", "Discuss why private commercial source was documented through a public case study.", "Walk through how Gemini is used in real workflows instead of being added as decoration."],
-      pt: ["Explicar como pagamentos, estado de pedidos e verificação de webhooks foram modelados.", "Discutir por que o código comercial privado foi documentado em estudo de caso público.", "Mostrar como o Gemini entra em fluxos reais, não como detalhe decorativo."]
+    askMeAbout: {
+      en: ["How payments, order state and webhook verification are modeled.", "Keeping stock and bookings correct when two requests race.", "Keeping the Gemini assistant from inventing prices or stock."],
+      pt: ["Como pagamentos, estado de pedidos e verificação de webhooks foram modelados.", "Como estoque e agendamentos continuam corretos com requisições simultâneas.", "Como o assistente Gemini não inventa preço nem estoque."]
     }
   },
   {
@@ -71,15 +71,15 @@ export const projects: Project[] = [
       en: ["Atomic acceptance and durable publication intent before returning 202.", "Protection against repeated HTTP requests, business references and queue deliveries.", "Serial-number uniqueness across warehouses within one organization.", "CloudFormation deployment, OpenAPI contract, integration and load tests."],
       pt: ["Aceite atômico e intenção de publicação durável antes de responder 202.", "Proteção contra requisições repetidas, referências de negócio e entregas duplicadas da fila.", "Número de série único entre armazéns da mesma organização.", "Deploy em CloudFormation, contrato OpenAPI, testes de integração e de carga."]
     },
-    talkingPoints: {
-      en: ["Explain why ECS/Fargate instead of Lambda for this workload.", "Discuss at-least-once SQS delivery and one stock effect per movement.", "Walk through the capacity plan for many warehouses."],
-      pt: ["Explicar por que ECS/Fargate em vez de Lambda neste caso.", "Discutir entrega at-least-once do SQS e um único efeito de estoque por movimento.", "Percorrer o plano de capacidade para muitos armazéns."]
+    askMeAbout: {
+      en: ["Why ECS/Fargate instead of Lambda for this workload.", "At-least-once SQS delivery with one stock effect per movement.", "The capacity plan for many warehouses."],
+      pt: ["Por que ECS/Fargate em vez de Lambda neste caso.", "Entrega at-least-once do SQS com um único efeito de estoque por movimento.", "O plano de capacidade para muitos armazéns."]
     }
   },
   {
     name: "Logs Microservices",
     featured: true,
-    stack: ["Express 5", "BullMQ", "Redis", "PostgreSQL", "Zod", "Pino", "Prometheus", "Docker"],
+    stack: ["TypeScript", "Express 5", "BullMQ", "Redis", "PostgreSQL", "Zod", "Pino", "Prometheus", "Docker"],
     links: [{ type: "repo", href: "https://github.com/helberjf/logs-microservices" }],
     summary: {
       en: "A structured-log ingestion pipeline with REST API, async worker, PostgreSQL persistence, search, stats, Prometheus metrics, OpenAPI and Docker.",
@@ -97,9 +97,9 @@ export const projects: Project[] = [
       en: ["202 Accepted ingestion with async processing.", "Idempotency through dedupeKey.", "Keyset pagination, JSONB filters and simple full-text search.", "Prometheus metrics, health checks, Docker Compose and automated tests."],
       pt: ["Ingestão 202 Accepted com processamento assíncrono.", "Idempotência via dedupeKey.", "Paginação keyset, filtros JSONB e busca textual simples.", "Métricas Prometheus, health checks, Docker Compose e testes automatizados."]
     },
-    talkingPoints: {
-      en: ["Explain the queue/worker pattern and why it protects API latency.", "Discuss idempotency and dead-letter handling.", "Walk through database indexes and search trade-offs."],
-      pt: ["Explicar o padrão fila/worker e como ele protege a latência da API.", "Discutir idempotência e tratamento de dead letters.", "Percorrer índices de banco e trade-offs de busca."]
+    askMeAbout: {
+      en: ["How the queue/worker split protects API latency.", "Ingestion deduplication and dead-letter handling.", "Database indexes and search trade-offs."],
+      pt: ["Como a separação fila/worker protege a latência da API.", "Deduplicação na ingestão e tratamento de dead letters.", "Índices de banco e trade-offs de busca."]
     }
   },
   {
@@ -126,9 +126,9 @@ export const projects: Project[] = [
       en: ["Validated AI output before persistence to avoid corrupt study state.", "Spaced repetition across vocabulary, lesson questions and flashcards.", "Deterministic practice from curated lessons without an AI provider call.", "Python and Node checks plus Playwright end-to-end flows."],
       pt: ["Validação de saída de IA antes de persistir para evitar corromper estudos.", "Repetição espaçada para vocabulário, perguntas e flashcards.", "Prática determinística a partir de aulas curadas, sem chamada a provedor de IA.", "Verificações em Python e Node e fluxos end-to-end com Playwright."]
     },
-    talkingPoints: {
-      en: ["Discuss why AI-generated content must be validated before saving.", "Explain how account ownership is enforced in the API rather than the frontend.", "Show how product scope grew from English tutoring into a broader learning system."],
-      pt: ["Discutir por que conteúdo gerado por IA precisa ser validado antes de salvar.", "Explicar como o isolamento por conta é garantido na API, não no frontend.", "Mostrar como o escopo cresceu de tutor de inglês para sistema de aprendizagem mais amplo."]
+    askMeAbout: {
+      en: ["Why AI-generated content is validated before saving.", "Account ownership enforced in the API rather than the frontend.", "Growing from an English tutor into a broader study system."],
+      pt: ["Por que conteúdo gerado por IA é validado antes de salvar.", "Isolamento por conta garantido na API, não no frontend.", "A evolução de tutor de inglês para um sistema de estudos mais amplo."]
     }
   }
 ];

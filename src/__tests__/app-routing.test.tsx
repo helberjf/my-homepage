@@ -33,7 +33,7 @@ describe("portfolio routes", () => {
   it("renders the interviewer project briefing page", () => {
     renderAt("/projects");
     expect(screen.getByRole("heading", { name: /Project Briefing/i })).toBeInTheDocument();
-    expect(screen.getAllByText(/Technical discussion points/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Engineering notes/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/E-commerce & Services Platform/i)).toBeInTheDocument();
     expect(screen.getByText(/Tutor and Professor/i)).toBeInTheDocument();
   });

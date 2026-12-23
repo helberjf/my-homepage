@@ -85,9 +85,9 @@ const englishResumeSections: ResumeSection[] = [
   {
     title: "Selected Projects",
     items: [
-      "E-commerce & Services Platform: Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, 40+ REST endpoints, MercadoPago/Pix, HMAC-verified webhooks, RBAC and a Gemini assistant.",
+      "E-commerce & Services Platform: Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, 118 REST handlers, MercadoPago/Pix, HMAC-verified webhooks, RBAC and a Gemini assistant.",
       "AWS Warehouse Intake: multi-warehouse receiving on ECS/Fargate, DynamoDB and SQS without Lambda; durable outbox, idempotent stock updates, dead-letter queue, CloudFormation and load tests.",
-      "Logs Microservices: Express 5, BullMQ/Redis worker, PostgreSQL, ingestion deduplication, dead-letter tracking, Prometheus metrics, OpenAPI and Docker.",
+      "Logs Microservices: TypeScript, Express 5, BullMQ/Redis worker, PostgreSQL, ingestion deduplication, dead-letter tracking, Prometheus metrics, OpenAPI and Docker.",
       "Tutor and Professor: Next.js + FastAPI study platform with AI-generated lessons, spaced repetition, authentication and Playwright end-to-end tests."
     ]
   },
@@ -148,9 +148,9 @@ const portugueseResumeSections: ResumeSection[] = [
   {
     title: "Projetos Selecionados",
     items: [
-      "E-commerce & Services Platform: Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, 40+ endpoints REST, MercadoPago/Pix, webhooks verificados com HMAC, RBAC e assistente Gemini.",
+      "E-commerce & Services Platform: Next.js 16, React 19, TypeScript, Prisma 7, PostgreSQL, 118 handlers REST, MercadoPago/Pix, webhooks verificados com HMAC, RBAC e assistente Gemini.",
       "AWS Warehouse Intake: recebimento em vários armazéns com ECS/Fargate, DynamoDB e SQS, sem Lambda; outbox durável, atualização idempotente de estoque, dead-letter queue, CloudFormation e testes de carga.",
-      "Logs Microservices: Express 5, worker BullMQ/Redis, PostgreSQL, deduplicação na ingestão, registro de dead letters, métricas Prometheus, OpenAPI e Docker.",
+      "Logs Microservices: TypeScript, Express 5, worker BullMQ/Redis, PostgreSQL, deduplicação na ingestão, registro de dead letters, métricas Prometheus, OpenAPI e Docker.",
       "Tutor and Professor: plataforma de estudos Next.js + FastAPI com aulas geradas por IA, repetição espaçada, autenticação e testes end-to-end com Playwright."
     ]
   },
@@ -239,12 +239,12 @@ export const profile: Profile = {
   evidence: {
     en: [
       { value: "AWS", label: "Serverless and ECS/Fargate backends with DynamoDB, SQS and EventBridge" },
-      { value: "40+", label: "REST endpoints in the e-commerce platform" },
+      { value: "118", label: "REST route handlers in the e-commerce platform" },
       { value: "400h", label: "AI postgraduate program at FGV" }
     ],
     pt: [
       { value: "AWS", label: "Backends serverless e ECS/Fargate com DynamoDB, SQS e EventBridge" },
-      { value: "40+", label: "endpoints REST na plataforma de e-commerce" },
+      { value: "118", label: "handlers REST na plataforma de e-commerce" },
       { value: "400h", label: "pós-graduação em IA pela FGV" }
     ]
   },

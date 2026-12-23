@@ -36,9 +36,9 @@ export function ProjectCard({ project, detailed = false }: ProjectCardProps) {
               <li key={item}>{item}</li>
             ))}
           </ul>
-          <h4>{language === "en" ? "Talking points" : "Pontos para discutir"}</h4>
+          <h4>{language === "en" ? "Ask me about" : "Pergunte sobre"}</h4>
           <ul>
-            {project.talkingPoints[language].map((item) => (
+            {project.askMeAbout[language].map((item) => (
               <li key={item}>{item}</li>
             ))}
           </ul>
