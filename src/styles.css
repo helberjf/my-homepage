@@ -253,6 +253,10 @@ main {
   gap: 1rem;
 }
 
+.project-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+}
+
 .project-briefing-list {
   display: grid;
   gap: 1.1rem;
