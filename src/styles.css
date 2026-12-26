@@ -528,6 +528,26 @@ main {
   display: inline-flex;
 }
 
+.resume-section .resume-jobs {
+  padding-left: 0;
+  list-style: none;
+}
+
+.resume-jobs > li + li {
+  margin-top: 0.45rem;
+}
+
+.resume-job-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+}
+
+.resume-job-heading span {
+  color: var(--muted);
+}
+
 .resume-project-link {
   margin-left: 0.4rem;
   color: var(--accent-strong);

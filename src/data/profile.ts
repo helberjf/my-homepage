@@ -15,9 +15,15 @@ type StackGroup = {
   items: string[];
 };
 
+export type ResumeJob = {
+  role: string;
+  period: string;
+  bullets: string[];
+};
+
 type ResumeSection = {
   title: string;
-  items: string[];
+  items: Array<string | ResumeJob>;
 };
 
 type ResumeContent = {
@@ -74,12 +80,24 @@ const englishResumeSections: ResumeSection[] = [
   {
     title: "Experience",
     items: [
-      "Full Stack Developer, Independent projects, October 2025 to present.",
-      "Norwell Brasil and DPI Planning Center (client work): multilingual and quote-request websites built with React and TypeScript, with SEO, accessibility checks and Playwright tests.",
-      "Mapa Hóspede: lead developer of a platform where accommodation hosts publish digital guest guides (React, TypeScript, Express, PostgreSQL/Drizzle, Stripe).",
-      "Máquina Team (personal project): website with Mercado Pago checkout and a management platform with memberships, store, CRM, messaging and role-based dashboards for a fight club (Next.js, Prisma, PostgreSQL, Redis). Built, but never fully rolled out.",
-      "Brazilian Navy, Marine Corps Officer (First Lieutenant), February 2011 to present, Rio de Janeiro, Brazil. Includes the Naval College (Colégio Naval, 2011 to 2013) and the Naval Academy (Escola Naval, 2014 to 2019).",
-      "Personnel management and mission planning for 400 service members."
+      {
+        role: "Full Stack Developer, Independent projects",
+        period: "Oct 2025 – Present · Remote",
+        bullets: [
+          "Lead developer of Mapa Hóspede, a platform where accommodation hosts publish digital guest guides: host dashboard, public guides, Stripe subscriptions, multilingual content and calendar sync (React, TypeScript, Express, PostgreSQL/Drizzle).",
+          "Built client websites for Norwell Brasil (four languages, structured quote requests) and DPI Planning Center (service cart and quote flow) with React, TypeScript, SEO, accessibility checks and Playwright tests.",
+          "Máquina Team (personal project): website with Mercado Pago checkout and a management platform with memberships, store, CRM, messaging and role-based dashboards for a fight club (Next.js, Prisma, PostgreSQL, Redis). Built, but never fully rolled out."
+        ]
+      },
+      {
+        role: "Marine Corps Officer (First Lieutenant), Brazilian Navy",
+        period: "Feb 2011 – Present · Rio de Janeiro, Brazil",
+        bullets: [
+          "Lead and coordinate teams in high-responsibility operations: planning, briefing and executing under time pressure.",
+          "Personnel management and mission planning for 400 service members.",
+          "Service includes officer training at the Naval College (2011 to 2013) and the Naval Academy (2014 to 2019)."
+        ]
+      }
     ]
   },
   {
@@ -105,7 +123,7 @@ const englishResumeSections: ResumeSection[] = [
       "CS50x Introduction to Computer Science, Harvard University, November 2025.",
       "React Developer (May 2023) and JavaScript Developer (October 2025), DIO.",
       "Mercado Pago Checkout Pro developer credential, November 2025.",
-      "AWS Certified Developer – Associate (DVA-C02): in preparation."
+      "In preparation: AWS Certified Cloud Practitioner (CLF-C02) and AWS Certified Developer – Associate (DVA-C02)."
     ]
   },
   {
@@ -137,12 +155,24 @@ const portugueseResumeSections: ResumeSection[] = [
   {
     title: "Experiência",
     items: [
-      "Desenvolvedor Full Stack, Projetos independentes, outubro de 2025 até o momento.",
-      "Norwell Brasil e DPI Planning Center (trabalho para clientes): sites multilíngues e de pedido de orçamento com React e TypeScript, SEO, verificações de acessibilidade e testes Playwright.",
-      "Mapa Hóspede: desenvolvedor principal de uma plataforma em que anfitriões publicam guias digitais para hóspedes (React, TypeScript, Express, PostgreSQL/Drizzle, Stripe).",
-      "Máquina Team (projeto pessoal): site com checkout Mercado Pago e plataforma de gestão com planos, loja, CRM, mensagens e painéis por perfil para uma academia de luta (Next.js, Prisma, PostgreSQL, Redis). Construída, mas nunca implantada por completo.",
-      "Marinha do Brasil, Oficial Fuzileiro Naval (Primeiro-Tenente), fevereiro de 2011 até o momento, Rio de Janeiro, Brasil. Inclui o Colégio Naval (2011 a 2013) e a Escola Naval (2014 a 2019).",
-      "Gestão de pessoal e planejamento de missões de 400 militares."
+      {
+        role: "Desenvolvedor Full Stack, Projetos independentes",
+        period: "out. 2025 – presente · Remoto",
+        bullets: [
+          "Desenvolvedor principal do Mapa Hóspede, plataforma em que anfitriões publicam guias digitais para hóspedes: painel do anfitrião, guias públicos, assinaturas Stripe, conteúdo multilíngue e sincronização de calendário (React, TypeScript, Express, PostgreSQL/Drizzle).",
+          "Sites para clientes: Norwell Brasil (quatro idiomas, pedidos de orçamento estruturados) e DPI Planning Center (carrinho de serviços e orçamento), com React, TypeScript, SEO, verificações de acessibilidade e testes Playwright.",
+          "Máquina Team (projeto pessoal): site com checkout Mercado Pago e plataforma de gestão com planos, loja, CRM, mensagens e painéis por perfil para uma academia de luta (Next.js, Prisma, PostgreSQL, Redis). Construída, mas nunca implantada por completo."
+        ]
+      },
+      {
+        role: "Oficial Fuzileiro Naval (Primeiro-Tenente), Marinha do Brasil",
+        period: "fev. 2011 – presente · Rio de Janeiro, Brasil",
+        bullets: [
+          "Lidera e coordena equipes em operações de alta responsabilidade: planejamento, briefing e execução sob pressão de tempo.",
+          "Gestão de pessoal e planejamento de missões de 400 militares.",
+          "Inclui a formação no Colégio Naval (2011 a 2013) e na Escola Naval (2014 a 2019)."
+        ]
+      }
     ]
   },
   {
@@ -168,7 +198,7 @@ const portugueseResumeSections: ResumeSection[] = [
       "CS50x Introduction to Computer Science, Harvard University, novembro de 2025.",
       "React Developer (maio de 2023) e JavaScript Developer (outubro de 2025), DIO.",
       "Credencial de desenvolvedor Mercado Pago Checkout Pro, novembro de 2025.",
-      "AWS Certified Developer – Associate (DVA-C02): em preparação."
+      "Em preparação: AWS Certified Cloud Practitioner (CLF-C02) e AWS Certified Developer – Associate (DVA-C02)."
     ]
   },
   {

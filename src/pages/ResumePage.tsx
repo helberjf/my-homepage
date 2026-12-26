@@ -61,13 +61,27 @@ export function ResumePage() {
       {resume.sections.map((section) => (
         <section className="resume-section" key={section.title}>
           <h3>{section.title}</h3>
-          <ul>
-            {section.items.map((item) => (
-              <li key={item}>
-                {item}
-                {projectLinks(item)}
-              </li>
-            ))}
+          <ul className={section.items.some((item) => typeof item !== "string") ? "resume-jobs" : undefined}>
+            {section.items.map((item) =>
+              typeof item === "string" ? (
+                <li key={item}>
+                  {item}
+                  {projectLinks(item)}
+                </li>
+              ) : (
+                <li key={item.role}>
+                  <div className="resume-job-heading">
+                    <strong>{item.role}</strong>
+                    <span>{item.period}</span>
+                  </div>
+                  <ul>
+                    {item.bullets.map((bullet) => (
+                      <li key={bullet}>{bullet}</li>
+                    ))}
+                  </ul>
+                </li>
+              )
+            )}
           </ul>
         </section>
       ))}
