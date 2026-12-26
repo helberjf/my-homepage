@@ -62,7 +62,7 @@ const englishResumeSections: ResumeSection[] = [
     title: "Professional Summary",
     items: [
       "Full Stack Developer building web applications with TypeScript, React, Next.js, Node.js and Python/FastAPI, from data modeling to deployment.",
-      "Builds event-driven backends on AWS (Lambda, API Gateway, DynamoDB, SQS, EventBridge, ECS/Fargate, AWS SAM) and practical AI/LLM features; preparing for the AWS Certified Developer – Associate (DVA-C02).",
+      "Builds event-driven backends on AWS (Lambda, API Gateway, DynamoDB, SQS, EventBridge, ECS/Fargate, AWS SAM) and practical AI/LLM features; preparing for the AWS Certified Developer – Associate (DVA-C03).",
       "Brazilian Navy officer with leadership experience in high-pressure operations, bringing ownership, discipline and clear communication to software delivery."
     ]
   },
@@ -85,8 +85,7 @@ const englishResumeSections: ResumeSection[] = [
         period: "Oct 2025 – Present · Remote",
         bullets: [
           "Lead developer of Mapa Hóspede, a platform where accommodation hosts publish digital guest guides: host dashboard, public guides, Stripe subscriptions, multilingual content and calendar sync (React, TypeScript, Express, PostgreSQL/Drizzle).",
-          "Built client websites for Norwell Brasil (four languages, structured quote requests) and DPI Planning Center (service cart and quote flow) with React, TypeScript, SEO, accessibility checks and Playwright tests.",
-          "Máquina Team (personal project): website with Mercado Pago checkout and a management platform with memberships, store, CRM, messaging and role-based dashboards for a fight club (Next.js, Prisma, PostgreSQL, Redis). Built, but never fully rolled out."
+          "Built client websites for Norwell Brasil (four languages, structured quote requests) and DPI Planning Center (service cart and quote flow) with React, TypeScript, SEO, accessibility checks and Playwright tests."
         ]
       },
       {
@@ -123,12 +122,12 @@ const englishResumeSections: ResumeSection[] = [
       "CS50x Introduction to Computer Science, Harvard University, November 2025.",
       "React Developer (May 2023) and JavaScript Developer (October 2025), DIO.",
       "Mercado Pago Checkout Pro developer credential, November 2025.",
-      "In preparation: AWS Certified Cloud Practitioner (CLF-C02) and AWS Certified Developer – Associate (DVA-C02)."
+      "In preparation: AWS Certified Cloud Practitioner (CLF-C02) and AWS Certified Developer – Associate (DVA-C03)."
     ]
   },
   {
     title: "Languages",
-    items: ["Portuguese: native.", "English: advanced.", "Spanish: advanced.", "French: beginner."]
+    items: ["Portuguese: native.", "English: advanced (fluent).", "Spanish: advanced (fluent).", "French: beginner."]
   }
 ];
 
@@ -137,7 +136,7 @@ const portugueseResumeSections: ResumeSection[] = [
     title: "Resumo Profissional",
     items: [
       "Desenvolvedor Full Stack que constrói aplicações web com TypeScript, React, Next.js, Node.js e Python/FastAPI, da modelagem de dados ao deploy.",
-      "Desenvolve backends orientados a eventos na AWS (Lambda, API Gateway, DynamoDB, SQS, EventBridge, ECS/Fargate, AWS SAM) e recursos práticos de IA/LLMs; em preparação para a AWS Certified Developer – Associate (DVA-C02).",
+      "Desenvolve backends orientados a eventos na AWS (Lambda, API Gateway, DynamoDB, SQS, EventBridge, ECS/Fargate, AWS SAM) e recursos práticos de IA/LLMs; em preparação para a AWS Certified Developer – Associate (DVA-C03).",
       "Oficial da Marinha do Brasil, com experiência de liderança em operações sob pressão, trazendo responsabilidade, disciplina e comunicação clara para a entrega de software."
     ]
   },
@@ -160,8 +159,7 @@ const portugueseResumeSections: ResumeSection[] = [
         period: "out. 2025 – presente · Remoto",
         bullets: [
           "Desenvolvedor principal do Mapa Hóspede, plataforma em que anfitriões publicam guias digitais para hóspedes: painel do anfitrião, guias públicos, assinaturas Stripe, conteúdo multilíngue e sincronização de calendário (React, TypeScript, Express, PostgreSQL/Drizzle).",
-          "Sites para clientes: Norwell Brasil (quatro idiomas, pedidos de orçamento estruturados) e DPI Planning Center (carrinho de serviços e orçamento), com React, TypeScript, SEO, verificações de acessibilidade e testes Playwright.",
-          "Máquina Team (projeto pessoal): site com checkout Mercado Pago e plataforma de gestão com planos, loja, CRM, mensagens e painéis por perfil para uma academia de luta (Next.js, Prisma, PostgreSQL, Redis). Construída, mas nunca implantada por completo."
+          "Sites para clientes: Norwell Brasil (quatro idiomas, pedidos de orçamento estruturados) e DPI Planning Center (carrinho de serviços e orçamento), com React, TypeScript, SEO, verificações de acessibilidade e testes Playwright."
         ]
       },
       {
@@ -198,12 +196,12 @@ const portugueseResumeSections: ResumeSection[] = [
       "CS50x Introduction to Computer Science, Harvard University, novembro de 2025.",
       "React Developer (maio de 2023) e JavaScript Developer (outubro de 2025), DIO.",
       "Credencial de desenvolvedor Mercado Pago Checkout Pro, novembro de 2025.",
-      "Em preparação: AWS Certified Cloud Practitioner (CLF-C02) e AWS Certified Developer – Associate (DVA-C02)."
+      "Em preparação: AWS Certified Cloud Practitioner (CLF-C02) e AWS Certified Developer – Associate (DVA-C03)."
     ]
   },
   {
     title: "Idiomas",
-    items: ["Português: nativo.", "Inglês: avançado.", "Espanhol: avançado.", "Francês: iniciante."]
+    items: ["Português: nativo.", "Inglês: avançado (fluente).", "Espanhol: avançado (fluente).", "Francês: iniciante."]
   }
 ];
 
@@ -245,13 +243,13 @@ export const profile: Profile = {
       "MBA (postgraduate specialization) in AI Applied to Military Systems, FGV",
       "Brazilian Navy officer with leadership experience under pressure",
       "Event-driven AWS backends with transactional outbox and idempotent consumers",
-      "Preparing for AWS Certified Developer – Associate (DVA-C02)"
+      "Preparing for AWS Certified Developer – Associate (DVA-C03)"
     ],
     pt: [
       "MBA (pós-graduação) em IA Aplicada a Sistemas Militares pela FGV",
       "Oficial da Marinha do Brasil, com experiência de liderança sob pressão",
       "Backends orientados a eventos na AWS com transactional outbox e consumidores idempotentes",
-      "Em preparação para a AWS Certified Developer – Associate (DVA-C02)"
+      "Em preparação para a AWS Certified Developer – Associate (DVA-C03)"
     ]
   },
   recruiterSummary: {
@@ -325,18 +323,18 @@ export const profile: Profile = {
       "CS50x Introduction to Computer Science, Harvard University.",
       "React Developer and JavaScript Developer, DIO.",
       "Mercado Pago Checkout Pro developer credential.",
-      "AWS Certified Developer – Associate (DVA-C02), in preparation."
+      "AWS Certified Cloud Practitioner (CLF-C02) and AWS Certified Developer – Associate (DVA-C03), in preparation."
     ],
     pt: [
       "CS50x Introduction to Computer Science, Harvard University.",
       "React Developer e JavaScript Developer, DIO.",
       "Credencial de desenvolvedor Mercado Pago Checkout Pro.",
-      "AWS Certified Developer – Associate (DVA-C02), em preparação."
+      "AWS Certified Cloud Practitioner (CLF-C02) e AWS Certified Developer – Associate (DVA-C03), em preparação."
     ]
   },
   languages: {
-    en: ["Portuguese: native", "English: advanced", "Spanish: advanced", "French: beginner"],
-    pt: ["Português: nativo", "Inglês: avançado", "Espanhol: avançado", "Francês: iniciante"]
+    en: ["Portuguese: native", "English: advanced (fluent)", "Spanish: advanced (fluent)", "French: beginner"],
+    pt: ["Português: nativo", "Inglês: avançado (fluente)", "Espanhol: avançado (fluente)", "Francês: iniciante"]
   },
   services: {
     en: ["Web development", "Application development", "AI automation", "Full-stack MVPs"],
